@@ -1,9 +1,15 @@
 import { Component, signal } from '@angular/core';
-import { RouterOutlet } from '@angular/router';
+import { RouterLink, RouterOutlet } from '@angular/router';
+import { BeautyServices } from './beauty-services/beauty-services';
+import { Home } from './home/home';
+import { TailoringServices } from './tailoring-services/tailoring-services';
+import { ContactUs } from './contact-us/contact-us';
+import { Showcases } from './showcases/showcases';
+import { HeaderComponent } from './header-component/header-component';
 
 @Component({
   selector: 'app-root',
-  imports: [RouterOutlet],
+  imports: [HeaderComponent,RouterLink,RouterOutlet,BeautyServices,Home,TailoringServices,ContactUs,Showcases],
   templateUrl: './app.html',
   styleUrl: './app.css'
 })

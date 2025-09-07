@@ -1,0 +1,16 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+    scroll-behavior: smooth;
+}
+.header{
+    background: #f8f0f5;
+    display: flex;
+    justify-content: space-between;
+}
+.nav_a{
+    color: #8a2be2;
+    font-weight: bold;
+}

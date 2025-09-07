@@ -1,0 +1,21 @@
+.main_bs{
+    display: grid;
+    grid-template-columns: auto;
+
+}
+.card_bs{
+    display: flex;
+    align-items: center;
+    min-height: 60vh;
+
+}
+.booking{
+    display: flex;
+
+
+}
+.bs_description{
+    display: flex;
+    flex-direction: column;
+    height: 90%;
+}
