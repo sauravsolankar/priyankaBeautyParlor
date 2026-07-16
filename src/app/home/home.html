@@ -68,40 +68,37 @@
     <button type="button" class="btn btn-outline-dark" data-bs-toggle="modal" data-bs-target="#myMODAL">BOOK APPOINTMENT</button>
   </div>
 </div>
-<div class="modal fade" id="myMODAL">
+
+<div class="modal fade" id="myMODAL" tabindex="-1" aria-hidden="true">
   <div class="modal-dialog modal-dialog-centered">
     <div class="modal-content">
 
-      <!-- Modal Header -->
       <div class="modal-header">
         <h4 class="modal-title">Book Your Appointment</h4>
-        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
       </div>
 
-      <!-- Modal body -->
       <div class="modal-body">
-
         <div class="container mt-3">
+          
+          <form #bookingForm="ngForm" (ngSubmit)="onBook(bookingForm.value); bookingForm.reset()">
 
-          <form action="" class="needs-validation">
+  <div class="form-floating mb-3 mt-3">
+    <input type="text" class="form-control" id="name" placeholder="Enter Name" name="name" ngModel required>
+    <label for="name">Name:</label>
+  </div>
 
-            <div class="form-floating mb-3 mt-3">
-              <input type="email" class="form-control" id="email" placeholder="Enter email" name="email" required>
-              <label for="email">Email:</label>
-            </div>
-            <div class="form-floating mb-3">
-              <input type="password" class="form-control" id="pwd" placeholder="Enter password" name="pswd" required>
-              <label for="pwd">Password:</label>
-            </div>
-            <button type="submit" class="btn btn-primary">BOOK</button>
-
-          </form>
+  <div class="form-floating mb-3">
+    <input type="email" class="form-control" id="email" placeholder="Enter email" name="email" ngModel required>
+    <label for="email">Email:</label>
+  </div>
+  
+  <button type="submit" class="btn btn-primary" data-bs-dismiss="modal" [disabled]="!bookingForm.valid">BOOK</button>
+</form>
 
         </div>
-
       </div>
 
-      <!-- Modal footer -->
       <div class="modal-footer">
         <button type="button" class="btn btn-danger" data-bs-dismiss="modal">Close</button>
       </div>
