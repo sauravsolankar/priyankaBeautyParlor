@@ -10,7 +10,7 @@ import { FormsModule } from '@angular/forms';
   styleUrl: './home.css'
 })
 export class Home {
-  private apiUrl = 'https://hypnotic-maturity-coastline.ngrok-free.dev/api/users';
+  private apiUrl = 'https://flask-crud-api-tnys.onrender.com/api/users';
 
   // 2. Inject Angular's HttpClient into the constructor
   constructor(private http: HttpClient) {}
