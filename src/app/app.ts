@@ -1,10 +1,5 @@
 import { Component, signal } from '@angular/core';
-import { RouterLink, RouterOutlet } from '@angular/router';
-import { BeautyServices } from './beauty-services/beauty-services';
-import { Home } from './home/home';
-import { TailoringServices } from './tailoring-services/tailoring-services';
-import { ContactUs } from './contact-us/contact-us';
-import { Showcases } from './showcases/showcases';
+import { RouterOutlet } from '@angular/router';
 import { HeaderComponent } from './header-component/header-component';
 import { HttpClient } from '@angular/common/http';
 
