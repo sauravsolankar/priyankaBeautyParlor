@@ -18,7 +18,7 @@ export class App {
   protected readonly title = signal('Parlor_with_Angular');
 
   constructor(private http: HttpClient) {
-    this.http.get('https://your-api.onrender.com/health')
+    this.http.get('https://flask-crud-api-tnys.onrender.com/health')
       .subscribe({
         next: () => console.log('Server is Online'),
         error: () => console.log('Server is Waking Up...'),
