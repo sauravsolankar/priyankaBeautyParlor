@@ -21,12 +21,12 @@ export class Home {
     // Send the POST request across the internet to your local machine
     this.http.post(this.apiUrl, formData).subscribe({
       next: (response) => {
-        console.log('Saved to Oracle DB successfully!', response);
+        console.log('Saved to Database successfully!', response);
         alert(`Thank you ${formData.name}! Your appointment has been registered.`);
       },
       error: (err) => {
         console.error('API Error:', err);
-        alert('Could not connect to the backend database server.');
+        alert('Sorry, there was an error saving your appointment.');
       }
     });
   }
